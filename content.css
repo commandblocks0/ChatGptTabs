@@ -1,0 +1,18 @@
+.tab-container {
+    background: var(--app-color-background-card);
+    border-radius: 50px;
+    padding: 4px;
+    pointer-events: auto !important;
+    display: flex;
+    gap: 4px;
+
+    .tab {
+        border-radius: 50px;
+        padding: 4px 8px;
+        cursor: pointer;
+        
+        &:hover, &.active {
+            background: var(--color-background-secondary-ghost-hover);
+        }
+    }
+}
