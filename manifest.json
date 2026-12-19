@@ -3,6 +3,9 @@
     "name": "ChatGptTabs",
     "version": "1.0.0",
     "description": "",
+    "icons": {
+        "128": "icons/128.png"
+    },
     "content_scripts": [
         {
             "matches": ["https://chatgpt.com/*"],
